@@ -1,0 +1,65 @@
+.home-page {
+  min-height: 100vh;
+}
+
+.auth-section {
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-container {
+  max-width: 500px;
+  width: 100%;
+  background: var(--secondary-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.auth-tabs {
+  display: flex;
+  background: var(--primary-color);
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 1.5rem;
+  background: transparent;
+  border: none;
+  color: var(--text-light);
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.auth-tab:hover {
+  background: rgba(233, 69, 96, 0.1);
+}
+
+.auth-tab.active {
+  border-bottom-color: var(--highlight-color);
+  color: var(--highlight-color);
+}
+
+.auth-content {
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .auth-section {
+    padding: 2rem 1rem;
+  }
+
+  .auth-container {
+    max-width: 100%;
+  }
+
+  .auth-content {
+    padding: 1.5rem;
+  }
+}

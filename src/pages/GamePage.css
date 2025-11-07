@@ -1,0 +1,79 @@
+.game-page {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.game-container {
+  max-width: 1600px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 320px 1fr 320px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.game-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.game-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 2rem;
+}
+
+.game-error h2 {
+  color: var(--text-light);
+  font-size: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+  .game-container {
+    grid-template-columns: 280px 1fr 280px;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .game-container {
+    grid-template-columns: 1fr;
+    max-width: 800px;
+  }
+
+  .game-sidebar.right {
+    order: 3;
+  }
+
+  .game-main {
+    order: 2;
+  }
+
+  .game-sidebar.left {
+    order: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .game-page {
+    padding: 1rem;
+  }
+
+  .game-container {
+    gap: 1rem;
+  }
+}

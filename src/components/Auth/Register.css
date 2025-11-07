@@ -1,0 +1,70 @@
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.terms-agreement {
+  margin-bottom: 1.5rem;
+}
+
+.terms-agreement .checkbox-label {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.terms-agreement a {
+  color: var(--highlight-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.terms-agreement a:hover {
+  text-decoration: underline;
+}
+
+/* Password Strength Indicator */
+.password-strength {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 4px;
+}
+
+.strength-bar {
+  flex: 1;
+  height: 4px;
+  background: var(--border-color);
+  border-radius: 2px;
+  transition: background-color 0.3s ease;
+}
+
+.strength-bar.active {
+  background: var(--success-color);
+}
+
+.strength-bar.active.weak {
+  background: var(--danger-color);
+}
+
+.strength-bar.active.medium {
+  background: var(--warning-color);
+}
+
+.strength-bar.active.strong {
+  background: var(--success-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-agreement .checkbox-label {
+    font-size: 12px;
+  }
+}

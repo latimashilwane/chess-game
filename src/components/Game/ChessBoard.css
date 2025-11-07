@@ -1,0 +1,80 @@
+.chessboard-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+/* Promotion Dialog */
+.promotion-dialog {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease;
+}
+
+.promotion-content {
+  background: var(--secondary-color);
+  padding: 2rem;
+  border-radius: var(--border-radius-lg);
+  border: 2px solid var(--highlight-color);
+  text-align: center;
+}
+
+.promotion-content h3 {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.promotion-pieces {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.promotion-piece {
+  width: 80px;
+  height: 80px;
+  font-size: 3rem;
+  background: var(--accent-color);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.promotion-piece:hover {
+  background: var(--highlight-color);
+  border-color: var(--highlight-color);
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .chessboard-container {
+    padding: 0.5rem;
+  }
+
+  .promotion-pieces {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .promotion-piece {
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+  }
+}
